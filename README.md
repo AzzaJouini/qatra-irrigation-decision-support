@@ -4,7 +4,12 @@
 
 Qatra ("drop" in Arabic) helps farmers use less water for the same harvest. It combines a **data warehouse with Power BI dashboards** (what happened?) and a **machine learning pipeline** (is this farm irrigating efficiently?), and was carried through to a startup pitch and a hardware prototype.
 
-**Context:** Integrated project, Semester 4 (2025–2026), Licence Business Computing (BI track), Esprit School of Business. Team of 6: I was project lead and CEO of the startup version.
+**Context:** Integrated project, Semester 4 (2025–2026), Licence Business Computing (BI track), Esprit School of Business.
+
+**My role: Project Leader · CEO · Spokesperson**
+- **Project leader** of the 6-person project team: planning, task split, and validation of every deliverable (data warehouse, ETL, ML, dashboards).
+- **CEO** of the Qatra student company in the INJAZ entrepreneurship programme: led and coordinated a class of **35 students** organised in teams, with full decision-making authority.
+- **Spokesperson:** delivered all of Qatra's pitches (**10+**), including to INJAZ and at ESB's Bal de Projets 2026.
 
 **Stack:** Python (pandas, scikit-learn) · Talend Open Studio · PostgreSQL · Power BI · Arduino
 
@@ -87,7 +92,7 @@ Qatra was also our Entrepreneurship (INJAZ) startup project:
 - **App prototype** (UI screens): farmer dashboard with irrigation recommendations, field intelligence, farm passport, and an admin network view. See [`docs/app-prototype`](docs/app-prototype).
 - **Hardware prototype:** an Arduino monitor with a DHT11 sensor, an LCD and a button. It shows temperature and humidity, and tells the farmer when to water. Code: [`hardware/qatra_monitor.ino`](hardware/qatra_monitor.ino).
 - **Business:** [Business Model Canvas](business/business_model_canvas.pdf), [pitch](business/pitch.pdf), [flyer](business/flyer.pdf).
-- Presented at ESB's **Bal de Projets 2026**; selected for the **APII** startup pre-label programme.
+- Pitched 10+ times, including to INJAZ and at ESB's **Bal de Projets 2026**; selected for the **APII** startup pre-label programme.
 
 | Farmer dashboard | Admin network overview |
 |---|---|
@@ -113,4 +118,4 @@ business/       business model canvas, pitch, flyer
 
 ## Team
 
-Azza Jouini (project lead), Hanna Hmouda, Salsabil Ben ElHadj, Firas Ben Salem, Salah Chebbi, Raed Meddeb.
+Azza Jouini (project leader, CEO and spokesperson), Hanna Hmouda, Salsabil Ben ElHadj, Firas Ben Salem, Salah Chebbi, Raed Meddeb.
